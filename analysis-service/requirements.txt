@@ -1,0 +1,8 @@
+redis
+PyGithub
+python-dotenv
+requests
+GitPython
+unidiff
+google-generativeai
+pymongo
